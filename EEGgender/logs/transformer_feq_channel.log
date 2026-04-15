@@ -1,0 +1,186 @@
+2026-02-23 21:21:27 - Log file: logs\transformer_feq_channel.log (append mode)
+2026-02-23 21:21:27 - Using device: cuda
+2026-02-23 21:21:27 - 
+加载数据...
+2026-02-23 21:21:29 - 总样本数: 37575
+2026-02-23 21:21:29 - 特征形状: (37575, 62, 5)  (N, 62, 5)
+2026-02-23 21:21:29 - 性别分布 - Male: 15030, Female: 22545
+2026-02-23 21:21:29 - 
+留一被试交叉验证 (LOSO): 15 折
+2026-02-23 21:21:29 - 
+======================================================================
+2026-02-23 21:21:29 - Experiment: Cascade (频段→通道)
+2026-02-23 21:21:29 - ======================================================================
+2026-02-23 21:21:30 -   模型参数量: 462,296
+2026-02-23 21:22:22 - Log file: logs\transformer_feq_channel.log (append mode)
+2026-02-23 21:22:22 - Using device: cuda
+2026-02-23 21:22:22 - 
+加载数据...
+2026-02-23 21:22:25 - 总样本数: 37575
+2026-02-23 21:22:25 - 特征形状: (37575, 62, 5)  (N, 62, 5)
+2026-02-23 21:22:25 - 性别分布 - Male: 15030, Female: 22545
+2026-02-23 21:22:25 - 
+留一被试交叉验证 (LOSO): 15 折
+2026-02-23 21:22:25 - 
+======================================================================
+2026-02-23 21:22:25 - Experiment: Cascade (频段→通道)
+2026-02-23 21:22:25 - ======================================================================
+2026-02-23 21:22:25 -   模型参数量: 462,296
+2026-02-23 21:28:46 -   [Cascade_Freq_Channel] Fold 1: Best model saved to transformer_feq_channel/weight\best_model_test_subject_1.pth (Acc: 0.6395)
+2026-02-23 21:35:30 -   [Cascade_Freq_Channel] Fold 2: Best model saved to transformer_feq_channel/weight\best_model_test_subject_2.pth (Acc: 0.8595)
+2026-02-23 21:35:40 -   [Cascade_Freq_Channel] Fold 3: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 21:35:40 -   [Cascade_Freq_Channel] Fold 3: Best model saved to transformer_feq_channel/weight\best_model_test_subject_3.pth (Acc: 1.0000)
+2026-02-23 21:35:46 -   [Cascade_Freq_Channel] Fold 4: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 21:35:46 -   [Cascade_Freq_Channel] Fold 4: Best model saved to transformer_feq_channel/weight\best_model_test_subject_4.pth (Acc: 1.0000)
+2026-02-23 21:35:52 -   [Cascade_Freq_Channel] Fold 5: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 21:35:52 -   [Cascade_Freq_Channel] Fold 5: Best model saved to transformer_feq_channel/weight\best_model_test_subject_5.pth (Acc: 1.0000)
+2026-02-23 21:36:10 -   [Cascade_Freq_Channel] Fold 6: Early stop at epoch 3 (Best Acc = 1.0)
+2026-02-23 21:36:10 -   [Cascade_Freq_Channel] Fold 6: Best model saved to transformer_feq_channel/weight\best_model_test_subject_6.pth (Acc: 1.0000)
+2026-02-23 21:42:33 -   [Cascade_Freq_Channel] Fold 7: Best model saved to transformer_feq_channel/weight\best_model_test_subject_7.pth (Acc: 0.3202)
+2026-02-23 21:42:41 -   [Cascade_Freq_Channel] Fold 8: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 21:42:41 -   [Cascade_Freq_Channel] Fold 8: Best model saved to transformer_feq_channel/weight\best_model_test_subject_8.pth (Acc: 1.0000)
+2026-02-23 21:42:49 -   [Cascade_Freq_Channel] Fold 9: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 21:42:49 -   [Cascade_Freq_Channel] Fold 9: Best model saved to transformer_feq_channel/weight\best_model_test_subject_9.pth (Acc: 1.0000)
+2026-02-23 21:42:56 -   [Cascade_Freq_Channel] Fold 10: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 21:42:56 -   [Cascade_Freq_Channel] Fold 10: Best model saved to transformer_feq_channel/weight\best_model_test_subject_10.pth (Acc: 1.0000)
+2026-02-23 21:43:04 -   [Cascade_Freq_Channel] Fold 11: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 21:43:04 -   [Cascade_Freq_Channel] Fold 11: Best model saved to transformer_feq_channel/weight\best_model_test_subject_11.pth (Acc: 1.0000)
+2026-02-23 21:43:36 -   [Cascade_Freq_Channel] Fold 12: Early stop at epoch 4 (Best Acc = 1.0)
+2026-02-23 21:43:36 -   [Cascade_Freq_Channel] Fold 12: Best model saved to transformer_feq_channel/weight\best_model_test_subject_12.pth (Acc: 1.0000)
+2026-02-23 21:50:03 -   [Cascade_Freq_Channel] Fold 13: Best model saved to transformer_feq_channel/weight\best_model_test_subject_13.pth (Acc: 0.9645)
+2026-02-23 21:50:10 -   [Cascade_Freq_Channel] Fold 14: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 21:50:10 -   [Cascade_Freq_Channel] Fold 14: Best model saved to transformer_feq_channel/weight\best_model_test_subject_14.pth (Acc: 1.0000)
+2026-02-23 21:50:18 -   [Cascade_Freq_Channel] Fold 15: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 21:50:18 -   [Cascade_Freq_Channel] Fold 15: Best model saved to transformer_feq_channel/weight\best_model_test_subject_15.pth (Acc: 1.0000)
+2026-02-23 21:50:18 - 
+  Cascade_Freq_Channel 完成:
+2026-02-23 21:50:18 -     Mean Acc = 0.9189 ± 0.1852, Max = 1.0000, Min = 0.3202
+2026-02-23 21:50:18 -     耗时: 1673.26 秒 (27.89 分钟)
+2026-02-23 21:50:18 - 
+======================================================================
+2026-02-23 21:50:18 - LOSO CROSS-VALIDATION RESULTS SUMMARY
+2026-02-23 21:50:18 - ======================================================================
+2026-02-23 21:50:18 - Cascade_Freq_Channel: Mean = 0.9189 ± 0.1852, Max = 1.0000, Min = 0.3202
+2026-02-23 21:50:18 - 
+详细结果 (每折准确率):
+2026-02-23 21:50:18 - Cascade_Freq_Channel: [0.6395, 0.8595, 1.0000, 1.0000, 1.0000, 1.0000, 0.3202, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 0.9645, 1.0000, 1.0000]
+2026-02-23 22:38:47 - Log file: logs\transformer_feq_channel.log (append mode)
+2026-02-23 22:38:47 - Using device: cuda
+2026-02-23 22:38:47 - 
+加载数据...
+2026-02-23 22:38:49 - 总样本数: 37575
+2026-02-23 22:38:49 - 特征形状: (37575, 62, 5)  (N, 62, 5)
+2026-02-23 22:38:49 - 性别分布 - Male: 15030, Female: 22545
+2026-02-23 22:38:49 - 
+留一被试交叉验证 (LOSO): 15 折
+2026-02-23 22:38:49 - 
+======================================================================
+2026-02-23 22:38:49 - Experiment: Cascade (频段→通道)
+2026-02-23 22:38:49 - ======================================================================
+2026-02-23 22:38:49 -   模型参数量: 462,296
+2026-02-23 22:39:00 -   [Cascade_Freq_Channel] Fold 1: Early stop at epoch 3 (Best Acc = 1.0)
+2026-02-23 22:39:00 -   [Cascade_Freq_Channel] Fold 1: Best model saved to transformer_feq_channel/weight\best_model_test_subject_1.pth (Acc: 1.0000)
+2026-02-23 22:42:31 -   [Cascade_Freq_Channel] Fold 2: Best model saved to transformer_feq_channel/weight\best_model_test_subject_2.pth (Acc: 0.8531)
+2026-02-23 22:42:36 -   [Cascade_Freq_Channel] Fold 3: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:42:36 -   [Cascade_Freq_Channel] Fold 3: Best model saved to transformer_feq_channel/weight\best_model_test_subject_3.pth (Acc: 1.0000)
+2026-02-23 22:42:40 -   [Cascade_Freq_Channel] Fold 4: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:42:40 -   [Cascade_Freq_Channel] Fold 4: Best model saved to transformer_feq_channel/weight\best_model_test_subject_4.pth (Acc: 1.0000)
+2026-02-23 22:42:45 -   [Cascade_Freq_Channel] Fold 5: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:42:45 -   [Cascade_Freq_Channel] Fold 5: Best model saved to transformer_feq_channel/weight\best_model_test_subject_5.pth (Acc: 1.0000)
+2026-02-23 22:43:09 -   [Cascade_Freq_Channel] Fold 6: Early stop at epoch 5 (Best Acc = 1.0)
+2026-02-23 22:43:09 -   [Cascade_Freq_Channel] Fold 6: Best model saved to transformer_feq_channel/weight\best_model_test_subject_6.pth (Acc: 1.0000)
+2026-02-23 22:46:43 -   [Cascade_Freq_Channel] Fold 7: Best model saved to transformer_feq_channel/weight\best_model_test_subject_7.pth (Acc: 0.8259)
+2026-02-23 22:46:47 -   [Cascade_Freq_Channel] Fold 8: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:46:47 -   [Cascade_Freq_Channel] Fold 8: Best model saved to transformer_feq_channel/weight\best_model_test_subject_8.pth (Acc: 1.0000)
+2026-02-23 22:46:51 -   [Cascade_Freq_Channel] Fold 9: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:46:51 -   [Cascade_Freq_Channel] Fold 9: Best model saved to transformer_feq_channel/weight\best_model_test_subject_9.pth (Acc: 1.0000)
+2026-02-23 22:46:55 -   [Cascade_Freq_Channel] Fold 10: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:46:55 -   [Cascade_Freq_Channel] Fold 10: Best model saved to transformer_feq_channel/weight\best_model_test_subject_10.pth (Acc: 1.0000)
+2026-02-23 22:47:01 -   [Cascade_Freq_Channel] Fold 11: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:47:01 -   [Cascade_Freq_Channel] Fold 11: Best model saved to transformer_feq_channel/weight\best_model_test_subject_11.pth (Acc: 1.0000)
+2026-02-23 22:47:13 -   [Cascade_Freq_Channel] Fold 12: Early stop at epoch 3 (Best Acc = 1.0)
+2026-02-23 22:47:13 -   [Cascade_Freq_Channel] Fold 12: Best model saved to transformer_feq_channel/weight\best_model_test_subject_12.pth (Acc: 1.0000)
+2026-02-23 22:47:26 -   [Cascade_Freq_Channel] Fold 13: Early stop at epoch 3 (Best Acc = 1.0)
+2026-02-23 22:47:26 -   [Cascade_Freq_Channel] Fold 13: Best model saved to transformer_feq_channel/weight\best_model_test_subject_13.pth (Acc: 1.0000)
+2026-02-23 22:47:31 -   [Cascade_Freq_Channel] Fold 14: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:47:31 -   [Cascade_Freq_Channel] Fold 14: Best model saved to transformer_feq_channel/weight\best_model_test_subject_14.pth (Acc: 1.0000)
+2026-02-23 22:47:35 -   [Cascade_Freq_Channel] Fold 15: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:47:35 -   [Cascade_Freq_Channel] Fold 15: Best model saved to transformer_feq_channel/weight\best_model_test_subject_15.pth (Acc: 1.0000)
+2026-02-23 22:47:35 - 
+  Cascade_Freq_Channel 完成:
+2026-02-23 22:47:35 -     Mean Acc = 0.9786 ± 0.0548, Max = 1.0000, Min = 0.8259
+2026-02-23 22:47:35 -     耗时: 525.95 秒 (8.77 分钟)
+2026-02-23 22:47:35 - 
+======================================================================
+2026-02-23 22:47:35 - LOSO CROSS-VALIDATION RESULTS SUMMARY
+2026-02-23 22:47:35 - ======================================================================
+2026-02-23 22:47:35 - Cascade_Freq_Channel: Mean = 0.9786 ± 0.0548, Max = 1.0000, Min = 0.8259
+2026-02-23 22:47:35 - 
+详细结果 (每折准确率):
+2026-02-23 22:47:35 - Cascade_Freq_Channel: [1.0000, 0.8531, 1.0000, 1.0000, 1.0000, 1.0000, 0.8259, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000]
+2026-02-23 22:52:25 - Log file: logs\transformer_feq_channel.log (append mode)
+2026-02-23 22:52:25 - Using device: cuda
+2026-02-23 22:52:25 - 
+加载数据...
+2026-02-23 22:52:28 - 总样本数: 37575
+2026-02-23 22:52:28 - 特征形状: (37575, 62, 5)  (N, 62, 5)
+2026-02-23 22:52:28 - 性别分布 - Male: 15030, Female: 22545
+2026-02-23 22:52:28 - 
+留一被试交叉验证 (LOSO): 15 折
+2026-02-23 22:52:28 - 
+======================================================================
+2026-02-23 22:52:28 - Experiment: Cascade (频段→通道)
+2026-02-23 22:52:28 - ======================================================================
+2026-02-23 22:52:28 -   模型参数量: 462,296
+2026-02-23 22:53:08 - Log file: logs\transformer_feq_channel.log (append mode)
+2026-02-23 22:53:08 - Using device: cuda
+2026-02-23 22:53:08 - 
+加载数据...
+2026-02-23 22:53:11 - 总样本数: 37575
+2026-02-23 22:53:11 - 特征形状: (37575, 62, 5)  (N, 62, 5)
+2026-02-23 22:53:11 - 性别分布 - Male: 15030, Female: 22545
+2026-02-23 22:53:11 - 
+留一被试交叉验证 (LOSO): 15 折
+2026-02-23 22:53:11 - 
+======================================================================
+2026-02-23 22:53:11 - Experiment: Cascade (频段→通道)
+2026-02-23 22:53:11 - ======================================================================
+2026-02-23 22:53:11 -   模型参数量: 482,449
+2026-02-23 22:55:18 -   [Cascade_Freq_Channel] Fold 1: Best model saved to transformer_feq_channel/weight\best_model_test_subject_1.pth (Acc: 0.7936)
+2026-02-23 22:58:01 -   [Cascade_Freq_Channel] Fold 2: Best model saved to transformer_feq_channel/weight\best_model_test_subject_2.pth (Acc: 0.8854)
+2026-02-23 22:58:04 -   [Cascade_Freq_Channel] Fold 3: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:58:04 -   [Cascade_Freq_Channel] Fold 3: Best model saved to transformer_feq_channel/weight\best_model_test_subject_3.pth (Acc: 1.0000)
+2026-02-23 22:58:08 -   [Cascade_Freq_Channel] Fold 4: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:58:08 -   [Cascade_Freq_Channel] Fold 4: Best model saved to transformer_feq_channel/weight\best_model_test_subject_4.pth (Acc: 1.0000)
+2026-02-23 22:58:11 -   [Cascade_Freq_Channel] Fold 5: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 22:58:11 -   [Cascade_Freq_Channel] Fold 5: Best model saved to transformer_feq_channel/weight\best_model_test_subject_5.pth (Acc: 1.0000)
+2026-02-23 22:58:21 -   [Cascade_Freq_Channel] Fold 6: Early stop at epoch 3 (Best Acc = 1.0)
+2026-02-23 22:58:21 -   [Cascade_Freq_Channel] Fold 6: Best model saved to transformer_feq_channel/weight\best_model_test_subject_6.pth (Acc: 1.0000)
+2026-02-23 23:01:01 -   [Cascade_Freq_Channel] Fold 7: Best model saved to transformer_feq_channel/weight\best_model_test_subject_7.pth (Acc: 0.6962)
+2026-02-23 23:01:05 -   [Cascade_Freq_Channel] Fold 8: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 23:01:05 -   [Cascade_Freq_Channel] Fold 8: Best model saved to transformer_feq_channel/weight\best_model_test_subject_8.pth (Acc: 1.0000)
+2026-02-23 23:01:09 -   [Cascade_Freq_Channel] Fold 9: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 23:01:09 -   [Cascade_Freq_Channel] Fold 9: Best model saved to transformer_feq_channel/weight\best_model_test_subject_9.pth (Acc: 1.0000)
+2026-02-23 23:01:12 -   [Cascade_Freq_Channel] Fold 10: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 23:01:12 -   [Cascade_Freq_Channel] Fold 10: Best model saved to transformer_feq_channel/weight\best_model_test_subject_10.pth (Acc: 1.0000)
+2026-02-23 23:01:15 -   [Cascade_Freq_Channel] Fold 11: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 23:01:15 -   [Cascade_Freq_Channel] Fold 11: Best model saved to transformer_feq_channel/weight\best_model_test_subject_11.pth (Acc: 1.0000)
+2026-02-23 23:01:22 -   [Cascade_Freq_Channel] Fold 12: Early stop at epoch 2 (Best Acc = 1.0)
+2026-02-23 23:01:22 -   [Cascade_Freq_Channel] Fold 12: Best model saved to transformer_feq_channel/weight\best_model_test_subject_12.pth (Acc: 1.0000)
+2026-02-23 23:04:18 -   [Cascade_Freq_Channel] Fold 13: Best model saved to transformer_feq_channel/weight\best_model_test_subject_13.pth (Acc: 0.9840)
+2026-02-23 23:04:21 -   [Cascade_Freq_Channel] Fold 14: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 23:04:21 -   [Cascade_Freq_Channel] Fold 14: Best model saved to transformer_feq_channel/weight\best_model_test_subject_14.pth (Acc: 1.0000)
+2026-02-23 23:04:24 -   [Cascade_Freq_Channel] Fold 15: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 23:04:24 -   [Cascade_Freq_Channel] Fold 15: Best model saved to transformer_feq_channel/weight\best_model_test_subject_15.pth (Acc: 1.0000)
+2026-02-23 23:04:24 - 
+  Cascade_Freq_Channel 完成:
+2026-02-23 23:04:24 -     Mean Acc = 0.9573 ± 0.0898, Max = 1.0000, Min = 0.6962
+2026-02-23 23:04:24 -     耗时: 673.52 秒 (11.23 分钟)
+2026-02-23 23:04:24 - 
+======================================================================
+2026-02-23 23:04:24 - LOSO CROSS-VALIDATION RESULTS SUMMARY
+2026-02-23 23:04:24 - ======================================================================
+2026-02-23 23:04:24 - Cascade_Freq_Channel: Mean = 0.9573 ± 0.0898, Max = 1.0000, Min = 0.6962
+2026-02-23 23:04:24 - 
+详细结果 (每折准确率):
+2026-02-23 23:04:24 - Cascade_Freq_Channel: [0.7936, 0.8854, 1.0000, 1.0000, 1.0000, 1.0000, 0.6962, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 0.9840, 1.0000, 1.0000]

@@ -1,0 +1,193 @@
+--- Experiment 1: MLP ---
+2026-02-22 22:12:54 -   Subject 4 (Female): MLP Best Acc = 1.0000
+2026-02-22 22:12:54 - 
+--- Experiment 2: CNN ---
+2026-02-22 22:17:04 -   Subject 4 (Female): CNN Best Acc = 0.9285
+2026-02-22 22:17:04 - 
+--- Experiment 3: Transformer (Freq) ---
+2026-02-22 22:18:28 -   Subject 4 (Female): Transformer (Freq) Best Acc = 1.0000
+2026-02-22 22:18:28 - 
+--- Experiment 4: Transformer (Channel) ---
+2026-02-22 22:24:51 -   Subject 4 (Female): Transformer (Channel) Best Acc = 1.0000
+2026-02-22 22:24:51 - 
+--- Experiment 5: Cascade (Freq->Channel) ---
+2026-02-22 22:32:20 -   Subject 4 (Female): Cascade (Freq->Channel) Best Acc = 1.0000
+2026-02-22 22:32:20 - 
+--- Experiment 6: Cascade (Channel->Freq) ---
+2026-02-22 22:45:19 -   Subject 4 (Female): Cascade (Channel->Freq) Best Acc = 1.0000
+2026-02-22 22:45:19 - 
+======================================================================
+2026-02-22 22:45:19 - Fold 5/15: Subject 5 (Female)
+2026-02-22 22:45:19 -   训练样本: 35070, 测试样本: 2505
+2026-02-22 22:45:19 - ======================================================================
+2026-02-22 22:45:19 - 
+--- Experiment 1: MLP ---
+2026-02-22 22:45:51 -   Subject 5 (Female): MLP Best Acc = 1.0000
+2026-02-22 22:45:51 - 
+--- Experiment 2: CNN ---
+2026-02-22 22:50:33 -   Subject 5 (Female): CNN Best Acc = 1.0000
+2026-02-22 22:50:33 - 
+--- Experiment 3: Transformer (Freq) ---
+2026-02-22 22:51:58 -   Subject 5 (Female): Transformer (Freq) Best Acc = 1.0000
+2026-02-22 22:51:58 - 
+--- Experiment 4: Transformer (Channel) ---
+2026-02-22 22:57:54 -   Subject 5 (Female): Transformer (Channel) Best Acc = 1.0000
+2026-02-22 22:57:54 - 
+--- Experiment 5: Cascade (Freq->Channel) ---
+2026-02-22 23:04:44 -   Subject 5 (Female): Cascade (Freq->Channel) Best Acc = 1.0000
+2026-02-22 23:04:44 - 
+--- Experiment 6: Cascade (Channel->Freq) ---
+2026-02-22 23:14:02 -   Subject 5 (Female): Cascade (Channel->Freq) Best Acc = 1.0000
+2026-02-22 23:14:02 - 
+======================================================================
+2026-02-22 23:14:02 - Fold 6/15: Subject 6 (Male)
+2026-02-22 23:14:02 -   训练样本: 35070, 测试样本: 2505
+2026-02-22 23:14:02 - ======================================================================
+2026-02-22 23:14:02 - 
+--- Experiment 1: MLP ---
+2026-02-22 23:14:30 -   Subject 6 (Male): MLP Best Acc = 0.9844
+2026-02-22 23:14:30 - 
+--- Experiment 2: CNN ---
+2026-02-22 23:18:21 -   Subject 6 (Male): CNN Best Acc = 1.0000
+2026-02-22 23:18:21 - 
+--- Experiment 3: Transformer (Freq) ---
+2026-02-22 23:20:01 -   Subject 6 (Male): Transformer (Freq) Best Acc = 1.0000
+2026-02-22 23:20:01 - 
+--- Experiment 4: Transformer (Channel) ---
+2026-02-22 23:25:53 -   Subject 6 (Male): Transformer (Channel) Best Acc = 0.7816
+2026-02-22 23:25:53 - 
+--- Experiment 5: Cascade (Freq->Channel) ---
+2026-02-22 23:33:07 -   Subject 6 (Male): Cascade (Freq->Channel) Best Acc = 1.0000
+2026-02-22 23:33:07 - 
+--- Experiment 6: Cascade (Channel->Freq) ---
+2026-02-23 00:04:13 - Log file: logs\gender_prediction_loso.log (append mode)
+2026-02-23 00:04:13 - Using device: cuda
+2026-02-23 00:04:13 - 
+加载数据（时间点展开）...
+2026-02-23 00:04:18 - 总样本数: 37575
+2026-02-23 00:04:18 - 特征形状: (37575, 62, 5)  (N, 62, 5)
+2026-02-23 00:04:18 - 性别分布 - Male: 15030, Female: 22545
+2026-02-23 00:04:18 - 
+留一被试交叉验证 (LOSO): 15 折
+2026-02-23 00:04:18 - 
+======================================================================
+2026-02-23 00:04:18 - Experiment 1/6: MLP (展平特征)
+2026-02-23 00:04:18 - ======================================================================
+2026-02-23 00:04:18 -   模型参数量: 148,149
+2026-02-23 00:05:28 -   [MLP] Fold 4: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 00:05:28 -   [MLP] Fold 5: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 00:07:21 -   [MLP] Fold 11: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 00:08:51 - 
+  MLP 完成:
+2026-02-23 00:08:51 -     Mean Acc = 0.7045 ± 0.2704, Max = 1.0000, Min = 0.2251
+2026-02-23 00:08:51 -     耗时: 272.98 秒 (4.55 分钟)
+2026-02-23 00:08:51 - 
+======================================================================
+2026-02-23 00:08:51 - Experiment 2/6: CNN (62x5图像)
+2026-02-23 00:08:51 - ======================================================================
+2026-02-23 00:08:51 -   模型参数量: 127,989
+2026-02-23 00:20:19 -   [CNN] Fold 3: Early stop at epoch 7 (Best Acc = 1.0)
+2026-02-23 00:25:14 -   [CNN] Fold 5: Early stop at epoch 3 (Best Acc = 1.0)
+2026-02-23 00:25:17 -   [CNN] Fold 6: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 00:25:24 -   [CNN] Fold 7: Early stop at epoch 2 (Best Acc = 1.0)
+2026-02-23 00:25:56 -   [CNN] Fold 8: Early stop at epoch 10 (Best Acc = 1.0)
+2026-02-23 00:26:21 -   [CNN] Fold 9: Early stop at epoch 8 (Best Acc = 1.0)
+2026-02-23 00:29:18 -   [CNN] Fold 11: Early stop at epoch 5 (Best Acc = 1.0)
+2026-02-23 00:30:59 -   [CNN] Fold 12: Early stop at epoch 28 (Best Acc = 1.0)
+2026-02-23 00:33:36 -   [CNN] Fold 13: Early stop at epoch 48 (Best Acc = 1.0)
+2026-02-23 00:39:16 - 
+  CNN 完成:
+2026-02-23 00:39:16 -     Mean Acc = 0.8803 ± 0.2315, Max = 1.0000, Min = 0.3106
+2026-02-23 00:39:16 -     耗时: 1825.07 秒 (30.42 分钟)
+2026-02-23 00:39:16 - 
+======================================================================
+2026-02-23 00:39:16 - Experiment 3/6: Transformer (频段序列)
+2026-02-23 00:39:16 - ======================================================================
+2026-02-23 00:39:16 -   模型参数量: 140,725
+2026-02-23 00:43:27 -   [Transformer_Freq] Fold 4: Early stop at epoch 2 (Best Acc = 1.0)
+2026-02-23 00:43:43 -   [Transformer_Freq] Fold 5: Early stop at epoch 10 (Best Acc = 1.0)
+2026-02-23 00:43:45 -   [Transformer_Freq] Fold 6: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 00:45:10 -   [Transformer_Freq] Fold 8: Early stop at epoch 2 (Best Acc = 1.0)
+2026-02-23 00:45:17 -   [Transformer_Freq] Fold 9: Early stop at epoch 4 (Best Acc = 1.0)
+2026-02-23 00:45:19 -   [Transformer_Freq] Fold 10: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 00:45:24 -   [Transformer_Freq] Fold 11: Early stop at epoch 3 (Best Acc = 1.0)
+2026-02-23 00:45:26 -   [Transformer_Freq] Fold 12: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 00:47:42 -   [Transformer_Freq] Fold 14: Early stop at epoch 35 (Best Acc = 1.0)
+2026-02-23 00:49:02 - 
+  Transformer_Freq 完成:
+2026-02-23 00:49:02 -     Mean Acc = 0.8846 ± 0.2018, Max = 1.0000, Min = 0.2567
+2026-02-23 00:49:02 -     耗时: 585.35 秒 (9.76 分钟)
+2026-02-23 00:49:02 - 
+======================================================================
+2026-02-23 00:49:02 - Experiment 4/6: Transformer (通道序列)
+2026-02-23 00:49:02 - ======================================================================
+2026-02-23 00:49:02 -   模型参数量: 797,365
+2026-02-23 00:56:41 -   [Transformer_Channel] Fold 3: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 00:56:46 -   [Transformer_Channel] Fold 4: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 00:56:50 -   [Transformer_Channel] Fold 5: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:04:29 -   [Transformer_Channel] Fold 8: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:04:34 -   [Transformer_Channel] Fold 9: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:08:28 -   [Transformer_Channel] Fold 11: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:16:21 -   [Transformer_Channel] Fold 14: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:16:26 -   [Transformer_Channel] Fold 15: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:16:26 - 
+  Transformer_Channel 完成:
+2026-02-23 01:16:26 -     Mean Acc = 0.8503 ± 0.2394, Max = 1.0000, Min = 0.2579
+2026-02-23 01:16:26 -     耗时: 1643.78 秒 (27.40 分钟)
+2026-02-23 01:16:26 - 
+======================================================================
+2026-02-23 01:16:26 - Experiment 5/6: Cascade (频段→通道)
+2026-02-23 01:16:26 - ======================================================================
+2026-02-23 01:16:26 -   模型参数量: 891,829
+2026-02-23 01:26:27 -   [Cascade_Freq_Channel] Fold 3: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:26:33 -   [Cascade_Freq_Channel] Fold 4: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:26:39 -   [Cascade_Freq_Channel] Fold 5: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:27:15 -   [Cascade_Freq_Channel] Fold 6: Early stop at epoch 6 (Best Acc = 1.0)
+2026-02-23 01:32:20 -   [Cascade_Freq_Channel] Fold 8: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:32:26 -   [Cascade_Freq_Channel] Fold 9: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:32:32 -   [Cascade_Freq_Channel] Fold 10: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:32:38 -   [Cascade_Freq_Channel] Fold 11: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:33:07 -   [Cascade_Freq_Channel] Fold 12: Early stop at epoch 5 (Best Acc = 1.0)
+2026-02-23 01:33:19 -   [Cascade_Freq_Channel] Fold 13: Early stop at epoch 2 (Best Acc = 1.0)
+2026-02-23 01:33:25 -   [Cascade_Freq_Channel] Fold 14: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:33:31 -   [Cascade_Freq_Channel] Fold 15: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:33:31 - 
+  Cascade_Freq_Channel 完成:
+2026-02-23 01:33:31 -     Mean Acc = 0.9489 ± 0.1064, Max = 1.0000, Min = 0.6786
+2026-02-23 01:33:31 -     耗时: 1025.93 秒 (17.10 分钟)
+2026-02-23 01:33:31 - 
+======================================================================
+2026-02-23 01:33:31 - Experiment 6/6: Cascade (通道→频段)
+2026-02-23 01:33:31 - ======================================================================
+2026-02-23 01:33:31 -   模型参数量: 895,477
+2026-02-23 01:48:18 -   [Cascade_Channel_Freq] Fold 3: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:48:27 -   [Cascade_Channel_Freq] Fold 4: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 01:48:45 -   [Cascade_Channel_Freq] Fold 5: Early stop at epoch 2 (Best Acc = 1.0)
+2026-02-23 02:03:30 -   [Cascade_Channel_Freq] Fold 8: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 02:03:38 -   [Cascade_Channel_Freq] Fold 9: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 02:03:47 -   [Cascade_Channel_Freq] Fold 10: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 02:03:56 -   [Cascade_Channel_Freq] Fold 11: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 02:18:41 -   [Cascade_Channel_Freq] Fold 14: Early stop at epoch 1 (Best Acc = 1.0)
+2026-02-23 02:18:58 -   [Cascade_Channel_Freq] Fold 15: Early stop at epoch 2 (Best Acc = 1.0)
+2026-02-23 02:18:58 - 
+  Cascade_Channel_Freq 完成:
+2026-02-23 02:18:58 -     Mean Acc = 0.7618 ± 0.3921, Max = 1.0000, Min = 0.0000
+2026-02-23 02:18:58 -     耗时: 2726.88 秒 (45.45 分钟)
+2026-02-23 02:18:58 - 
+======================================================================
+2026-02-23 02:18:58 - LOSO CROSS-VALIDATION RESULTS SUMMARY
+2026-02-23 02:18:58 - ======================================================================
+2026-02-23 02:18:58 - MLP: Mean = 0.7045 ± 0.2704, Max = 1.0000, Min = 0.2251
+2026-02-23 02:18:58 - CNN: Mean = 0.8803 ± 0.2315, Max = 1.0000, Min = 0.3106
+2026-02-23 02:18:58 - Transformer_Freq: Mean = 0.8846 ± 0.2018, Max = 1.0000, Min = 0.2567
+2026-02-23 02:18:58 - Transformer_Channel: Mean = 0.8503 ± 0.2394, Max = 1.0000, Min = 0.2579
+2026-02-23 02:18:58 - Cascade_Freq_Channel: Mean = 0.9489 ± 0.1064, Max = 1.0000, Min = 0.6786
+2026-02-23 02:18:58 - Cascade_Channel_Freq: Mean = 0.7618 ± 0.3921, Max = 1.0000, Min = 0.0000
+2026-02-23 02:18:58 - 
+详细结果 (每折准确率):
+2026-02-23 02:18:58 - MLP: [0.4874, 0.2890, 0.6990, 1.0000, 1.0000, 0.9022, 0.2251, 0.7090, 0.9745, 0.3397, 1.0000, 0.8547, 0.8108, 0.8587, 0.4176]
+2026-02-23 02:18:58 - CNN: [0.3106, 0.6874, 1.0000, 0.9964, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 0.3397, 1.0000, 1.0000, 1.0000, 0.9613, 0.9094]
+2026-02-23 02:18:58 - Transformer_Freq: [0.6315, 0.2567, 0.7932, 1.0000, 1.0000, 1.0000, 0.7573, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 0.9713, 1.0000, 0.8591]
+2026-02-23 02:18:58 - Transformer_Channel: [0.9653, 0.7653, 1.0000, 1.0000, 1.0000, 0.7900, 0.2579, 1.0000, 1.0000, 0.9317, 1.0000, 0.3178, 0.7265, 1.0000, 1.0000]
+2026-02-23 02:18:58 - Cascade_Freq_Channel: [0.6786, 0.8347, 1.0000, 1.0000, 1.0000, 1.0000, 0.7202, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000]
+2026-02-23 02:18:58 - Cascade_Channel_Freq: [0.0000, 0.8523, 1.0000, 1.0000, 1.0000, 0.9381, 0.6367, 1.0000, 1.0000, 1.0000, 1.0000, 0.0000, 0.0000, 1.0000, 1.0000]
